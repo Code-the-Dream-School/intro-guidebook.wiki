@@ -2,7 +2,7 @@
 
 _This page reflects Code the Dream's Intro to Programming curriculum v.4, which was introduced in January 2024. The mentor resources update is ongoing – we appreciate your patience as we complete the resources!_
 
-This page  contains the learning objectives, overview, key resources, and rubrics for each lesson. Use the sidebar on the right to navigate to the appropriate lesson. Submit your own resources if you found anything helpful for grading or holding a mentor session!
+This page contains the learning objectives, overview, key resources, and rubrics for each lesson. Use the sidebar on the right to navigate to the appropriate lesson. Submit your own resources if you found anything helpful for grading or holding a mentor session!
 
 # 1.1 Learning to Learn
 

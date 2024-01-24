@@ -35,5 +35,45 @@ If you have a busy week and might get behind on assignment review, please tell y
 
 # Resources for 1:1 Mentors 
 
+The most important thing you can do as a 1:1 mentor is make your students feel comfortable. Some students are more social than others, but no students will reach out or ask for help if they don't feel safe and relaxed in your sessions. Be proactive in building relationships with your students – reach out on Slack, check in with them, and remind them that you care about them. 
+
+* Check out CTD’s [norms for communicating with students](https://docs.google.com/document/d/e/2PACX-1vQIipbHD9o5p6p1H6DDrrKX1mbtU0D7vDZF059L-UdFOvozu2k3E1OjQ1_MCuUSLbrtuZ4ofzNcRUpk/pub), and reach out to Reid if you ever have an interaction with a student that makes you feel uncomfortable.
+* Keep a lively DM conversation going on with your regular students. Sometimes, they don't need a session, but will appreciate a check-in from you.  
+
+## Sample Mentor Session Outline
+
+1. **Check in personally** with the student. What’s going on in their life? How are they feeling about the class? 
+2. Try to **assess the student’s level of understanding** of this week’s material. 
+3. **Ask** students how much they have completed of (1) the online learning materials and (2) the assignment. 
+4. **Use the learning objectives** to determine how close the student is to understanding the week’s material. 
+5. **Address specific questions** from the student. Remember to let the student lead the thinking here, even [if they are reluctant to do so](https://docs.google.com/document/d/1Ipdz-nqDTmTIpCEtq29w9z-Z2Ybjo0frF0vN5RnrsG4/edit?usp=sharing). 
+6. **Help the student set a specific goal** about when they will work on this week’s assignment and when they expect to turn it in. 
+7. **Complete the [Mentor Session Report Form](https://airtable.com/appoSRJMlXH9KvE6w/shrp0jjRtoMyTXRzh)** and let the CILs or CTD staff know if there are any areas your or the student need additional support.
+
 # Resources for Group Instructors
+
+The most important thing you can do as a Group Instructor is make your students feel comfortable sharing, asking questions, and discussing. In the most effective mentor sessions, you may only do 20% of the talking because students are active and leading conversations of their own. Creating an environment that feels safe, friendly, and open to questions is key in getting to this type of mentor session. 
+
+Check out CTD’s [norms for communicating with students](https://docs.google.com/document/d/e/2PACX-1vQIipbHD9o5p6p1H6DDrrKX1mbtU0D7vDZF059L-UdFOvozu2k3E1OjQ1_MCuUSLbrtuZ4ofzNcRUpk/pub), and reach out to Reid if you ever have an interaction with a student that makes you feel uncomfortable.  
+
+## Sample Mentor Session Outline
+
+1. **Welcome students to the session and take attendance**. You may want to ask an icebreaker question to get students talking. Building trust and creating an environment where students feel comfortable is essential to learning. Make sure you have heard from each student before you start, even if it’s a simple “hi” in the Zoom chat. 
+2. **Assess students’ progress**. Students may be on different levels of understanding with the material. Ask, “On a scale of 1-5, rate where your progress on the assignments: (1) Haven’t started (2) Just started (3) About halfway (4) Almost done (5) Done.” You may need to pivot based on students’ responses. 
+3. **Review the main concepts from the week**. Check the [learning objectives](https://learn.codethedream.org/wp-content/uploads/2022/09/Intro-to-Programming-Learning-Objectives.pdf) for an overview of what students are learning each week. 
+4. **Address questions from the videos or assignments**. Screen sharing, “think-alouds,” and pair programming are highly effective methods of responding to student questions. Don’t be afraid to admit you don’t know the answer – instead, screen share as you try to conduct research to answer student questions. 
+5. **Close out the session**. Recap what you have discussed and ask a student to share something new that they learned during this session. 
+6. **Complete the [Mentor Session Report Form](https://airtable.com/appoSRJMlXH9KvE6w/shrp0jjRtoMyTXRzh)** (even if no one attends your session) and post a recap of what you discussed in your mentor session in the #[class name]-announcements channel. 
+Please avoid canceling mentor sessions – this creates instability for students. You can ask if another mentor will substitute for you that week. If you have to cancel or reschedule your mentor session, please message students in #[class name]-announcements channel and update the mentor sessions spreadsheet.
+
+## Teaching Tips for Group Mentors 
+
+Some research-supported strategies to use in your sessions are: 
+
+1. **Wait time**. Research shows that students need 5 to 15 seconds to (a) formulate questions when asked if they have any questions or (b) respond to your question. This sometimes feels awkward on a Zoom call, but _make sure to allow for 10 seconds of silence for students to respond to you._ 
+2. **Think aloud**. Narrating your thinking allows students to learn how developers approach problems. For example, you could say something like, “When I saw this problem, I decided to approach it by…” 
+3. **Positive narration**. If a student does something you like, tell them! This can be as simple as “I appreciate that Raheem has his camera on today” or “That was an excellent question.” 
+4. **Anonymous Surveys**. Sometimes, students are more comfortable sharing their questions anonymously. You can create a quick Google Form that allows students to submit questions. 
+5. **“Warm call” on students**. Cold-calling students can be intimidating, so you can check in with quiet students by saying something like: “Christine, I haven’t heard from you today, so I’m going to ask you about [topic] next.” 
+6. **Repeat/Reframe**. Remember that many students are not native English speakers. It’s always helpful to repeat or reframe questions/answers if you feel like students don’t understand, or incorporate visuals. 
 

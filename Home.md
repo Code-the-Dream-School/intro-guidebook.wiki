@@ -4,7 +4,7 @@ As always, we extend a heartfelt thanks for volunteering with Code the Dream. We
 
 Check the sidebar for links to our pages for each curriculum lesson, as well as resources for your specific volunteer role, FAQs, and menor session tips and guidelines.
 
-## Home Page Table of Contents
+# Table of Contents
 
 1. Overview of mentor roles and responsibilities
 2. Links to key resources: student curriculum, mentor guidelines, and community code of conduct 

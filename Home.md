@@ -1,5 +1,3 @@
-# Intro to Programming Mentor Guidebook
-
 **Welcome to the intro-guidebook wiki!** This is a hub for all the available mentor resources in Code the Dream's Intro to Programming class. 
 
 As always, we extend a heartfelt thanks for volunteering with Code the Dream. We're grateful for the knowledge and experience you bring to our students, and are excited for the relationships you will build. Please [contact Reid](mailto:reid@codethedream.org) if you have any questions about these materials. 

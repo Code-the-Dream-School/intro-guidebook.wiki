@@ -1,9 +1,10 @@
-TBD Intro text 
+Any kind of teaching is hard – it demands time, technical knowledge, and emotional labor. These resources are here to make sure you know exactly what to do walking into a mentor session, and have evidence-backed strategies for how to engage with students. 
 
 What's on this page? 
 * Resources for assignment review
 * Resources for 1:1 Mentors 
 * Resources for Group Instructors
+* Research-supported tips for effective mentor sessions
 
 # Resources for Assignment Review
 

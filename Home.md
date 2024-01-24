@@ -10,11 +10,11 @@ Check the sidebar for links to our pages for each curriculum lesson, as well as 
 2. Links to key resources: student curriculum, mentor guidelines, and community code of conduct 
 3. Who to contact with important questions
 
-## Overview of mentor roles and responsibilities
+# Overview of mentor roles and responsibilities
 
 Code the Dream class mentors can take on two roles: **Group Instructors** and **1:1 Mentors & Reviewers**.
 
-### Group Instructors
+## Group Instructors
 
 Group Instructors hold one (or more) weekly one-hour Zoom sessions with small groups of. In these sessions, Group Instructors can review the content students have learned asynchronously, answer questions and provide examples about the content, facilitate discussions on the content and assignments, and guide students through the initial steps of the assignment. 
 
@@ -29,7 +29,7 @@ Group Instructors hold one (or more) weekly one-hour Zoom sessions with small gr
 1. Your goal is to **host at least one group session each week**. You can expect about 5-7 students at each session, although there may be more students in the first few weeks or during challenging weeks (like the Git and GitHub lessons). See the **Leading a Group Session** page for a sample group session outline and tips for mentoring. 
 2. Fill out the [Mentor Session Report Form](https://airtable.com/appoSRJMlXH9KvE6w/shrp0jjRtoMyTXRzh) after each mentor session. 
 
-### By-Appointment Mentors & Reviewers
+## By-Appointment Mentors & Reviewers
 
 **By-Appointment Mentors & Reviewers** are paired with 3-5 students in a cohort. They review these students' assignments each week and are available for 1:1 meetings with students who need individual help. 
 
@@ -49,13 +49,13 @@ Your goal is to **connect at least once with each of your assigned students each
 
 For resources on completing assignment reviews and 1:1 sessions, access the [Big-Picture Resources page](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Big%E2%80%90Picture-Resources).
 
-## Links to Key Resources 
+# Links to Key Resources 
 
 * All student is hosted on our LMS app, **CTD Learns**. Log in [here](https://classes.codethedream.org/) using your GitHub ID. Let Reid or Mary Alice know if you have any trouble with login.
 * Read through CTD's [norms for communicating with students](https://docs.google.com/document/d/e/2PACX-1vQIipbHD9o5p6p1H6DDrrKX1mbtU0D7vDZF059L-UdFOvozu2k3E1OjQ1_MCuUSLbrtuZ4ofzNcRUpk/pub) and the volunteer agreement. 
 * Check the Slack channel for your class (#classname-volunteers) for links to the recording of your orientation, your mentor session schedule, and announcements from your CIL(s). 
 
-## Who can I contact for help? 
+# Who can I contact for help? 
 
 * Contact your CIL(s) for questions about curriculum specifics, mentor session dates and times, issues with students, and changes to your schedule or volunteer commitment.
 * Contact [Reid](mailto:reid@codethedream.org) for questions relating to mentor session guidance, mentoring best practices, or if you want feedback on your mentor sessions. 

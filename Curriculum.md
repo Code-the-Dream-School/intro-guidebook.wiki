@@ -44,10 +44,9 @@ No student assignment this week!
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 2 | JS Basics | TBD | 2.1 Slides |
+| 2 | JS Basics | Students will be able to fork a Replit file; declare string, numerical, and boolean variables; practice with concatenating strings; and complete basic math problems.  | [2.1 Slides](https://drive.google.com/drive/u/0/folders/1HzzdWhTZOxF5X1hvT1JUO9LmOqaiplec) |
 
 ## Overview
-TBD
 
 ## Guidance for Mentors
 TBD

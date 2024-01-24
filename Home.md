@@ -49,9 +49,7 @@ Your goal is to **connect at least once with each of your assigned students each
 2. **Meet 1:1 with students** who schedule a meeting. See below for a sample outline of a 1:1 session.
 3. Feel free to **check in with students via Slack regularly**, especially if you haven’t heard from them in a while. This can help build relationships and let students know you are invested in their success.
 
-For resources on completing assignment reviews and 1:1 sessions, access these pages:
-* Instructions for completing assignment reviews
-* Tips for successful 1:1 mentor sessions
+For resources on completing assignment reviews and 1:1 sessions, access the [Big-Picture Resources page](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Big%E2%80%90Picture-Resources).
 
 ## Links to Key Resources 
 

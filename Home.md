@@ -20,6 +20,8 @@ Code the Dream class mentors can take on two roles: **Group Instructors** and **
 
 Group Instructors hold one (or more) weekly one-hour Zoom sessions with small groups of. In these sessions, Group Instructors can review the content students have learned asynchronously, answer questions and provide examples about the content, facilitate discussions on the content and assignments, and guide students through the initial steps of the assignment. 
 
+**Check out the [Quick Start Guide for Group Instructors](https://github.com/Code-the-Dream-School/intro-guidebook/blob/main/Group%20Instructor%20%E2%80%93%20Intro%20to%20Programming%20(1).pdf) to get an easy overview of your responsibilities and resources.**
+
 **How do I get set up as a Group Instructor?**
 
 1. Choose a day and time for your weekly group session. The time will be listed on the schedule posted by your Cohort Instructional Leader (CIL) each week.
@@ -32,6 +34,8 @@ Group Instructors hold one (or more) weekly one-hour Zoom sessions with small gr
 ### By-Appointment Mentors & Reviewers
 
 **By-Appointment Mentors & Reviewers** are paired with 3-5 students in a cohort. They review these students' assignments each week and are available for 1:1 meetings with students who need individual help. 
+
+**Check out the [Quick Start Guide for 1:1 Mentors and Reviewers](https://github.com/Code-the-Dream-School/intro-guidebook/blob/main/1_1%20Mentor%20and%20Reviewer%20-%20Intro%20to%20Programming%20(1)%20(1).pdf) to get an easy overview of your responsibilities and resources.**
 
 **How do I get set up as a 1:1 Mentor and Reviewer?**
 

@@ -1,5 +1,3 @@
-# Big-Picture Resources
-
 TBD Intro text 
 
 What's on this page? 

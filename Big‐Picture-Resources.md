@@ -24,7 +24,7 @@ What's on this page?
 4. Once you are done, use the form link provided in your email (also listed as “Pre-fill Link for Reviewers” in your dashboard) to indicate that you have reviewed the work and left a comment/suggested changes. Once you submit this form the student will receive an email letting them know if their Assignment was marked successful or needing revisions, and sharing anything you put in the “Comments for Students” section of the form.  
 5. If needed, repeat the process when students re-submit their assignment with changes based on your feedback. 
 
-Intro CILs Tom and Teresa have put together guidelines and tips for reviewing assignments [here](https://docs.google.com/document/d/1PN8irQoBGrqoGpydzVqBGfYwcR2qM7Bh/edit). It's a living document, so feel free to return to it for more tips throughout the class. 
+Intro CILs Tom and Teresa have put suggestions reviewing assignments in both Replit and GitHub [here](https://docs.google.com/document/d/1PN8irQoBGrqoGpydzVqBGfYwcR2qM7Bh/edit). It's a living document, so feel free to return to it for more tips throughout the class. 
 
 ## Tips for Assignment Review
 

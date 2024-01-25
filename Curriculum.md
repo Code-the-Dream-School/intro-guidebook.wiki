@@ -2,11 +2,11 @@ _This page reflects Code the Dream's Intro to Programming curriculum v.4, which 
 
 This page contains the learning objectives, overview, key resources, and rubrics for each lesson. Use the sidebar on the right to navigate to the appropriate lesson. Submit your own resources if you found anything helpful for grading or holding a mentor session!
 
-# 1.1 Learning to Learn
+# Week 0: Learning to Learn
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 1 | Learning to Learn | Students will be able to interpret the core principles and values of Agile software development, analyze common pitfalls in software development processes, and apply techniques to cultivate an effective developer mindset and learning practices. | No slides this week. |
+| 0 | Learning to Learn | Students will be able to interpret the core principles and values of Agile software development, analyze common pitfalls in software development processes, and apply techniques to cultivate an effective developer mindset and learning practices. | No slides this week. |
 
 ## Overview
 This lesson is a big-picture overview of tools and strategies to be successful in Code the Dream's program. Here's a high-level breakdown of each section: 
@@ -38,7 +38,7 @@ You are welcome to host office hours this week, but most of you probably won't h
 
 No student assignment this week!
 
-# 2.1 JavaScript Basics
+# Week 1: JavaScript Basics
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
@@ -55,11 +55,11 @@ You can mark the student's assignment as complete if they:
 
 - [ ] TBD
 
-# 2.2 JavaScript Functions
+# Week 2: JavaScript Functions
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 3 | JS Functions | TBD | 2.2 Slides |
+| 2 | JS Functions | TBD | 2.2 Slides |
 
 ## Overview
 TBD
@@ -73,11 +73,11 @@ You can mark the student's assignment as complete if they:
 
 - [ ] TBD
 
-# 2.3 JavaScript Loops and Arrays
+# Week 3: JavaScript Loops and Arrays
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 4 | JS Loops and Arrays | TBD | 2.3 Slides |
+| 3 | JS Loops and Arrays | TBD | 2.3 Slides |
 
 ## Overview
 TBD
@@ -91,10 +91,10 @@ You can mark the student's assignment as complete if they:
 
 - [ ] TBD
 
-# 2.4 JavaScript Objects
+# Week 4: JavaScript Objects
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 5 | JS Objects | TBD | 2.4 Slides |
+| 4 | JS Objects | TBD | 2.4 Slides |
 
 ## Overview
 TBD
@@ -108,7 +108,7 @@ You can mark the student's assignment as complete if they:
 
 - [ ] TBD
 
-# 2.5 JavaScript Array Methods
+# Week 5: JavaScript Array Methods
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
 | 6 | JS Array Methods | TBD | 2.5 Slides |

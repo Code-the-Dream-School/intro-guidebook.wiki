@@ -42,7 +42,7 @@ No student assignment this week!
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 2 | JS Basics | Students will be able to fork a Replit file; declare string, numerical, and boolean variables; practice with concatenating strings; and complete basic math problems.  | [2.1 Slides](https://drive.google.com/drive/u/0/folders/1HzzdWhTZOxF5X1hvT1JUO9LmOqaiplec) |
+| 2 | JS Basics | Students will be able to fork a Replit file; declare string, numerical, and boolean variables; practice with concatenating strings; and complete basic math problems.  | [Week 1 Slides](https://drive.google.com/drive/u/0/folders/1HzzdWhTZOxF5X1hvT1JUO9LmOqaiplec) |
 
 ## Overview
 
@@ -59,7 +59,7 @@ You can mark the student's assignment as complete if they:
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 2 | JS Functions | TBD | 2.2 Slides |
+| 2 | JS Functions | TBD | Week 2 Slides |
 
 ## Overview
 TBD
@@ -77,7 +77,7 @@ You can mark the student's assignment as complete if they:
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 3 | JS Loops and Arrays | TBD | 2.3 Slides |
+| 3 | JS Loops and Arrays | TBD | Week 3 Slides |
 
 ## Overview
 TBD
@@ -94,7 +94,7 @@ You can mark the student's assignment as complete if they:
 # Week 4: JavaScript Objects
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 4 | JS Objects | TBD | 2.4 Slides |
+| 4 | JS Objects | TBD | Week 4 Slides |
 
 ## Overview
 TBD
@@ -111,7 +111,7 @@ You can mark the student's assignment as complete if they:
 # Week 5: JavaScript Array Methods
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 6 | JS Array Methods | TBD | 2.5 Slides |
+| 6 | JS Array Methods | TBD | Week 5 Slides |
 
 ## Overview
 TBD

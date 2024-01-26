@@ -3,7 +3,7 @@
 | 0 | Learning to Learn | Students will be able to interpret the core principles and values of Agile software development, analyze common pitfalls in software development processes, and apply techniques to cultivate an effective developer mindset and learning practices. | No slides this week. |
 
 # Overview
-This lesson is a big-picture overview of tools and strategies to be successful in Code the Dream's program. Here's a high-level breakdown of each section: 
+This lesson is a big-picture overview of tools and strategies to be successful in Code the Dream's program. Here's a high-level breakdown of the skills and concepts we introduce to students: 
 
 * Getting Started: Software is powerful but also complex to build, requiring processes like Agile methodologies.
 * What is Agile?: Agile focuses on frequent delivery of working software, adapting to changing requirements.

@@ -41,5 +41,5 @@ Potential FAQs or trouble spots from this week include:
 Grading this first week should be pretty straightforward! You can mark the student's assignment as complete if they: 
 
 - [ ] Have forked the Replit file and submitted their assignment. 
-- [ ] Use proper syntax and good JavaScript logic to solve each question.
-- [ ] `console.log` inputs properly for each of the 15 questions. 
+- [ ] `console.log` inputs properly for each of the 15 questions.
+- [ ] Use proper syntax and good JavaScript logic to solve each question. [Example answers link](https://replit.com/@CarlosMoncada5/Lesson-1-JavaScript-Basics#index.js). (Note that some student variation is expected!)

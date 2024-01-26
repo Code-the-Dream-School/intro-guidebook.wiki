@@ -1,10 +1,8 @@
-# Week 1: JavaScript Basics
-
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
 | 2 | JS Basics | Students will be able to fork a Replit file; declare string, numerical, and boolean variables; practice with concatenating strings; and complete basic math problems.  | [Week 1 Slides](https://drive.google.com/drive/u/0/folders/1HzzdWhTZOxF5X1hvT1JUO9LmOqaiplec) |
 
-## Overview
+# Overview
 
 Here is an overview of what students cover this week:
 
@@ -27,7 +25,7 @@ Practice using strings, logical/comparison operators, and if/else conditional st
   * The key goals are to practice core language fundamentals, use comments/console logs effectively, and write conditional logic.
   * Students should watch out for small syntax issues, data type and conversion errors, and make sure to break down complex math concepts.
 
-## Guidance for Mentors
+# Guidance for Mentors
 
 * Code the Dream's curriculum uses materials from [Project Odin](https://www.theodinproject.com/paths/foundations/courses/foundations), an open-source text curriculum, and [Scrimba](https://scrimba.com/allcourses) for video content. Some returning students might be used to Treehouse; we replaced Treehouse with Scrimba in January 2024. 
 * Since this is the first week of "real" content, you might see many students for the first time in your mentor sessions. Put lots of effort these first few weeks into relationship-building. It will pay off in the long run if students feel comfortable and safe in your mentor sessions. Check the Big Picture Resources page for ideas on making students feel comfortable in the sessions. 
@@ -38,7 +36,7 @@ Potential FAQs or trouble spots from this week include:
   * Deadlines are "soft" – there is no penalty for turning in an assignment late – but students who get 2+ weeks behind are very unlikely to finish the class. 
   * Scrimba is free for students - if it asks them to pay, they should go back and click the coupon code link Mary Alice sent them!
 
-## Assignment Rubric
+# Assignment Rubric
 
 Grading this first week should be pretty straightforward! You can mark the student's assignment as complete if they: 
 

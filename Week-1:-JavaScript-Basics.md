@@ -28,7 +28,7 @@ Practice using strings, logical/comparison operators, and if/else conditional st
 # Guidance for Mentors
 
 * Code the Dream's curriculum uses materials from [Project Odin](https://www.theodinproject.com/paths/foundations/courses/foundations), an open-source text curriculum, and [Scrimba](https://scrimba.com/allcourses) for video content. Some returning students might be used to Treehouse; we replaced Treehouse with Scrimba in January 2024. 
-* Since this is the first week of "real" content, you might see many students for the first time in your mentor sessions. Put lots of effort these first few weeks into relationship-building. It will pay off in the long run if students feel comfortable and safe in your mentor sessions. Check the Big Picture Resources page for ideas on making students feel comfortable in the sessions. 
+* Since this is the first week of "real" content, you might see many students for the first time in your mentor sessions. Put lots of effort these first few weeks into relationship-building. It will pay off in the long run if students feel comfortable and safe in your mentor sessions. Check the [Big Picture Resources](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Big%E2%80%90Picture-Resources) page for ideas on making students feel comfortable in the sessions. 
 
 Potential FAQs or trouble spots from this week include: 
 * Students may have lots of questions early on about expectations. As a quick reminder: 

@@ -16,13 +16,13 @@ Incomplete resources:
 * [Week 6: Intro to Algorithms](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-6:-Intro-to-Algorithms)
 * [Week 7: Git Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-7:-Git-Basics)
 * [Week 8: How the Web Works](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-8:-How-the-Web-Works)
-* Week 9: HTML and Accessibility
-* Week 10: CSS Basics
-* Week 11: CSS Layout 
-* Week 12: Responsive Design
-* Week 13: The DOM API
-* Week 14: Asynchronous Programming and Promises
-* Week 15: The Fetch API 
-* Week 16: Node, NPM, and Packages
-* Week 17: A Deeper Look at Git
-* Week 18: Final Project
+* [Week 9: HTML and Accessibility](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-9:-HTML-and-Accessibility)
+* [Week 10: CSS Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-10:-CSS-Basics)
+* [Week 11: CSS Layout](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-11:-CSS-Layout)
+* [Week 12: Responsive Design](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-12:-Responsive-Design)
+* [Week 13: The DOM API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-13:-The-DOM-API)
+* [Week 14: Asynchronous Programming and Promises](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-13:-The-DOM-API)
+* [Week 15: Fetch API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-15:-Fetch-API)
+* [Week 16: Node, NPM, and Packages](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-16:-Node,-NPM,-and-Packages)
+* [Week 17: A Deeper Look at Git](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-17:-A-Deeper-Look-at-Git)
+* [Week 18: Final Project](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-18:-Final-Project)

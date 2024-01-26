@@ -1,42 +1,29 @@
 _This page reflects Code the Dream's Intro to Programming curriculum v.4, which was introduced in January 2024. The mentor resources update is ongoing – we appreciate your patience as we complete the resources!_
 
-This page contains the learning objectives, overview, key resources, and rubrics for each lesson. Use the sidebar on the right to navigate to the appropriate lesson. Submit your own resources if you found anything helpful for grading or holding a mentor session!
+This page contains a link to learning objectives, curriculum resources, and rubrics for each lesson. For a general overview of learning objectives, [access this document](). 
 
-# Week 0: Learning to Learn
+# Mentor resources for each lesson
 
-| Week | Topic | Learning Objectives | Key Resources |
-|-------|-------|--------------------|-------------|
-| 0 | Learning to Learn | Students will be able to interpret the core principles and values of Agile software development, analyze common pitfalls in software development processes, and apply techniques to cultivate an effective developer mindset and learning practices. | No slides this week. |
+_Under construction! We'll try to stay two weeks ahead of the Haumea Intro class._
 
-## Overview
-This lesson is a big-picture overview of tools and strategies to be successful in Code the Dream's program. Here's a high-level breakdown of each section: 
-
-* Getting Started: Software is powerful but also complex to build, requiring processes like Agile methodologies.
-* What is Agile?: Agile focuses on frequent delivery of working software, adapting to changing requirements.
-* 80/20 Principle: Focus on the vital 20% of features that 80% of users need.
-* Pitfalls without Planning: Careful planning avoids issues like scope creep and changing requirements.
-* Mental Mindset: Develop good learning strategies, habits, motivation and a growth mentality.
-* Learning How to Learn: Figure out your optimal learning style and methodologies.
-* Pomodoro: Use focused 25-minute intervals to improve productivity.
-* Proper Habits: Build consistent coding habits.
-* Motivation: Motivation follows action, fueled by small successes.
-* Reset Your Limits: Push past self-imposed limits by expanding perspectives.
-* Growth Mindset: Overcome analysis paralysis and the fear of failure.
-* Take Actionable Steps: Take ownership, set goals, focus deeply.
-* Learn in Public: Accelerate learning by sharing publicly.
-* Imposter Syndrome: Overcome self-doubt through change in mindset and measuring progress.
-
-## Guidance for Mentors
-
-You are welcome to host office hours this week, but most of you probably won't have mentor sessions. There are a few things you can do to use this time wisely. 
-
-- [ ] Overview the curriculum and mentor resources, especially the big-picture resources. 
-- [ ] Introduce yourself in the #classname-discussion channel so students get to know you. 
-- [ ] Reach out individually to your assigned students via a Slack DM. Let them know you are excited to work with them, and that you'll be around for assignment review and questions when they arise. 
-
-## Assignment Rubric
-
-No student assignment this week!
+* [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
+* [Week 1: JavaScript Basics]()
+* Week 2: JavaScript Loops and Arrays
+* Week 3: JavaScript Objects 
+* Week 4: JavaScript Array Methods
+* Week 5: Intro to Algorithms
+* Week 6: Git Basics
+* Week 7: How the Web Works
+* Week 8: HTML and Accessibility
+* Week 9: CSS Basics
+* Week 10: CSS Layout 
+* Week 11: Responsive Design
+* Week 12: The DOM API
+* Week 13: Asynchronous Programming and Promises
+* Week 14: The Fetch API 
+* Week 15: Node, NPM, and Packages
+* Week 16: A Deeper Look at Git
+* Weeks 17-18: Final Project
 
 # Week 1: JavaScript Basics
 

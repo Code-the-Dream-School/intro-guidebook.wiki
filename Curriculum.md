@@ -4,19 +4,20 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)
-* [Week 2: JavaScript Loops and Arrays](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-2:-JavaScript-Loops-and-Arrays)
-* Week 3: JavaScript Objects 
-* Week 4: JavaScript Array Methods
-* Week 5: Intro to Algorithms
-* Week 6: Git Basics
-* Week 7: How the Web Works
-* Week 8: HTML and Accessibility
-* Week 9: CSS Basics
-* Week 10: CSS Layout 
-* Week 11: Responsive Design
-* Week 12: The DOM API
-* Week 13: Asynchronous Programming and Promises
-* Week 14: The Fetch API 
-* Week 15: Node, NPM, and Packages
-* Week 16: A Deeper Look at Git
-* Weeks 17-18: Final Project
+* Week 2: JavaScript Functions
+* Week 3: JavaScript Loops and Arrays
+* Week 4: JavaScript Objects 
+* Week 5: JavaScript Array Methods
+* Week 6: Intro to Algorithms
+* Week 7: Git Basics
+* Week 8: How the Web Works
+* Week 9: HTML and Accessibility
+* Week 10: CSS Basics
+* Week 11: CSS Layout 
+* Week 12: Responsive Design
+* Week 13: The DOM API
+* Week 14: Asynchronous Programming and Promises
+* Week 15: The Fetch API 
+* Week 16: Node, NPM, and Packages
+* Week 17: A Deeper Look at Git
+* Week 18: Final Project

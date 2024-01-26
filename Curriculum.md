@@ -1,10 +1,6 @@
 _This page reflects Code the Dream's Intro to Programming curriculum v.4, which was introduced in January 2024. The mentor resources update is ongoing – we appreciate your patience as we complete the resources!_
 
-This page contains a link to learning objectives, curriculum resources, and rubrics for each lesson. For a general overview of learning objectives, [access this document](). 
-
-# Mentor resources for each lesson
-
-_Under construction! We'll try to stay two weeks ahead of the Haumea Intro class._
+Below are links to learning objectives, curriculum resources, and rubrics for each lesson. For a general overview of learning objectives, [access this document](). 
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)

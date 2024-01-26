@@ -4,7 +4,7 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)
-* Week 2: JavaScript Loops and Arrays
+* [Week 2: JavaScript Loops and Arrays](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-2:-JavaScript-Loops-and-Arrays)
 * Week 3: JavaScript Objects 
 * Week 4: JavaScript Array Methods
 * Week 5: Intro to Algorithms

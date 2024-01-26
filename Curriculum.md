@@ -7,7 +7,7 @@ This page contains a link to learning objectives, curriculum resources, and rubr
 _Under construction! We'll try to stay two weeks ahead of the Haumea Intro class._
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
-* [Week 1: JavaScript Basics]()
+* [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)
 * Week 2: JavaScript Loops and Arrays
 * Week 3: JavaScript Objects 
 * Week 4: JavaScript Array Methods

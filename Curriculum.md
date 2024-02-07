@@ -7,10 +7,10 @@ Completed resources:
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)
 * [Week 2: JavaScript Functions](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-2:-JavaScript-Functions)
+* [Week 3: JavaScript Loops and Arrays](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-3:-JavaScript-Loops-and-Arrays)
 
 Incomplete resources:
 
-* [Week 3: JavaScript Loops and Arrays](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-3:-JavaScript-Loops-and-Arrays)
 * [Week 4: JavaScript Objects](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-4:-JavaScript-Objects)
 * [Week 5: JavaScript Array Methods](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-5:-JavaScript-Array-Methods)
 * [Week 6: Intro to Algorithms](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-6:-Intro-to-Algorithms)

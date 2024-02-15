@@ -2,7 +2,7 @@
 
 As always, we extend a heartfelt thanks for volunteering with Code the Dream. We're grateful for the knowledge and experience you bring to our students, and are excited for the relationships you will build. Please [contact Reid](mailto:reid@codethedream.org) if you have any questions about these materials. 
 
-Check the sidebar for links to our pages for each curriculum lesson, as well as resources for your specific volunteer role, FAQs, and menor session tips and guidelines.
+Check the sidebar for links to our pages for each curriculum lesson, as well as resources for your specific volunteer role, FAQs, and mentor session tips and guidelines.
 
 # Table of Contents
 

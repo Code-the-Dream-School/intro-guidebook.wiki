@@ -12,7 +12,7 @@ Check the sidebar for links to our pages for each curriculum lesson, as well as 
 
 # Overview of mentor roles and responsibilities
 
-Code the Dream class mentors can take on two roles: **Group Instructors** and **1:1 Mentors & Reviewers**.
+Code the Dream class mentors can take on two roles: **Group Instructors** and **1:1 Mentors & Reviewers**. These responsibilities are also linked in the [Mentor Toolkit folder](https://drive.google.com/drive/folders/1SOenQ03OyWlRC23rEIkUI__JJrDr-HJi?usp=sharing).
 
 ## Group Instructors
 

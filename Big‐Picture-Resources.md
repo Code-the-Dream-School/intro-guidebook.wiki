@@ -6,6 +6,8 @@ What's on this page?
 * Resources for Group Instructors
 * Research-supported tips for effective mentor sessions
 
+You can find additional resources linked in this [Mentor Toolkit folder](https://drive.google.com/drive/folders/1SOenQ03OyWlRC23rEIkUI__JJrDr-HJi?usp=sharing) Google Drive folder!
+
 # Resources for Assignment Review
 
 ## Outline of the Process

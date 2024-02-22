@@ -1,6 +1,6 @@
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 4 | JavaScript Objects | Students will be able to create and access JavaScript objects, including array methods like map(), filter(), and reduce(). | [Week 4 Slides](https://drive.google.com/file/d/1H61YS2Kl32Lld8ohGcxPEArD7nCntNij/view?usp=sharing) |
+| 4 | JavaScript Objects | Students will be able to create and access JavaScript objects. | [Week 4 Slides](https://drive.google.com/file/d/1H61YS2Kl32Lld8ohGcxPEArD7nCntNij/view?usp=sharing) |
 
 # Overview
 

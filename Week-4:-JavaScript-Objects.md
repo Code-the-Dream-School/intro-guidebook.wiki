@@ -10,13 +10,6 @@
   * Key-value pairs for storing data
   * Accessing properties
   * Using operators
-* II. Array Methods
-  * map() - transforms array data
-  * filter() - filters array based on condition
-  * reduce() - reduces array to single value
-* III. Benefits
-  * More concise and readable code
-  * Less prone to bugs
 
 Note that if students are using the Scrimba videos, they only need to watch the  first four!
 

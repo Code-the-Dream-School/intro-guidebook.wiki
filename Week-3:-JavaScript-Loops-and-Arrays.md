@@ -1,6 +1,6 @@
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 3 | JS Loops & Arrays | Students will be able to use loops to repeat tasks and iterate in JavaScript; work with arrays in JavaScript – create, access elements, modify arrays; and write reusable functions that use parameters, loops, arrays and return values. | [Week 3 Slides](https://drive.google.com/file/d/1H61YS2Kl32Lld8ohGcxPEArD7nCntNij/view?usp=sharing) |
+| 3 | JS Loops & Arrays | Students will be able to use loops to repeat tasks and iterate in JavaScript; work with arrays in JavaScript – create, access elements, modify arrays; and write reusable functions that use parameters, loops, arrays and return values. | [Week 3 Slides](https://drive.google.com/file/d/1h6m9I-uJpNlz2S0VKbO_KZ6LxA3hgY_8/view?usp=sharing) |
 
 # Overview
 

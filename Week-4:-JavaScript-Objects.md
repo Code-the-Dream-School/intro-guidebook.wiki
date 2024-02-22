@@ -18,10 +18,6 @@ Note that if students are using the Scrimba videos, they only need to watch the 
 * Objects
   * Students may struggle with object syntax at first. Encourage them to practice creating objects, accessing properties, etc. 
   * Explain the difference between dot and bracket notation for accessing properties clearly. Students often mix these up initially.
-* Array Methods
-  * The array method callbacks may be confusing at first. Make sure students are solid on callback functions before diving into methods like map, filter, reduce.
-  * When introducing reduce, spend extra time on how the accumulator works across iterations. This trips up many learners. Provide visuals if helpful.
-  * Don't worry if they don't master these methods right away. They take time and practice to sink in. Focus more on concept over syntax details.
 
 # Assignment Rubric
 

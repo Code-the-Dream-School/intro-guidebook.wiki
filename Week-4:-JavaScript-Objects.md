@@ -82,12 +82,12 @@ Question 5:
       }
     ];
 
-function sortArray(arr){
-  return arr.toSorted((a, b) => a.libraryID - b.libraryID);
-}
+    function sortArray(arr){
+      return arr.toSorted((a, b) => a.libraryID - b.libraryID);
+    }
 
-console.log("Q5: ",sortArray(library));
-console.log("Q5 original array:  ", library);
+    console.log("Q5: ",sortArray(library));
+    console.log("Q5 original array:  ", library);
 
 Question 6: 
 

@@ -6,7 +6,7 @@
 
 [JavaScript Fundamentals Part 5: Object Basics](https://www.theodinproject.com/lessons/foundations-fundamentals-part-5)
 
-* I. Objects
+* Objects
   * Key-value pairs for storing data
   * Accessing properties
   * Using operators

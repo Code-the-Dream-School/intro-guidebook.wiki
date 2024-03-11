@@ -60,4 +60,4 @@ For resources on completing assignment reviews and 1:1 sessions, access the [Big
 
 # Teaching Resources 
 
-Check out the curriculum section of this wiki for week-by-week teaching resources. 
+Check out the [curriculum](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Curriculum) section of this wiki for week-by-week teaching resources. 

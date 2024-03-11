@@ -10,11 +10,11 @@ Completed resources:
 * [Week 3: JavaScript Loops and Arrays](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-3:-JavaScript-Loops-and-Arrays)
 * [Week 4: JavaScript Objects](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-4:-JavaScript-Objects)
 * [Week 5: JavaScript Array Methods](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-5:-JavaScript-Array-Methods)
+* [Week 6: Intro to Algorithms](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-6:-Intro-to-Algorithms)
+* [Week 7: Git Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-7:-Git-Basics)
 
 Incomplete resources:
 
-* [Week 6: Intro to Algorithms](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-6:-Intro-to-Algorithms)
-* [Week 7: Git Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-7:-Git-Basics)
 * [Week 8: How the Web Works](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-8:-How-the-Web-Works)
 * [Week 9: HTML and Accessibility](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-9:-HTML-and-Accessibility)
 * [Week 10: CSS Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-10:-CSS-Basics)

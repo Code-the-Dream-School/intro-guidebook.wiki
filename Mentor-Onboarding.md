@@ -1,6 +1,25 @@
+Welcome to Code the Dream! Thank you for your commitment to creating a world in which tech comes from all of us and benefits all of us. This guide has all the resources you need to get set up as a classes volunteer with Code the Dream.
 
+If you have questions, please reach out to [Reid](mailto:reid@codethedream.org), [Mary Alice](mailto:maryalice@codethedream.org), or your Cohort Instructional Leader.
 
-# Overview of mentor roles and responsibilities
+Also, make sure to add Code the Dream as a volunteer experience on LinkedIn! [Here is a quick reference guide](https://docs.google.com/document/d/1b_xKcBkqlsCWMci-X8oClXzD7DPJhkThjTO0tANpLzc/edit?usp=sharing) with language to describe your volunteer role. Also, connect with CTD on social media:
+
+  * [Facebook](https://www.facebook.com/CodeTheDream/)
+  * [LinkedIn](https://www.linkedin.com/school/code-the-dream/)
+  * [Instagram](https://www.instagram.com/code_the_dream/?hl=en)
+  * [Twitter](https://twitter.com/codethedream)
+  * [TikTok](https://www.tiktok.com/@codethedream)
+
+# Getting Started
+There are two main platforms you'll use to volunteer:
+  * CTD's Slack workspace
+  * [CTD Learns App](https://classes.codethedream.org/) (Code the Dream's LMS for students). 
+
+Let Reid know if you have not received access to either of these platforms. 
+
+Students may be enrolled in any one of our four 18-week classes: Intro to Programming, React.js, Node.js, and Ruby on Rails. Each week, students have access to video and article learning materials and are required to complete a coding assignment. Mentors help students by reviewing assignments, hosting small group instructional sessions, and meeting 1:1 with students. 
+
+# # Overview of mentor roles and responsibilities
 
 Code the Dream class mentors can take on two roles: **Group Instructors** and **1:1 Mentors & Reviewers**. These responsibilities are also linked in the [Mentor Toolkit folder](https://drive.google.com/drive/folders/1SOenQ03OyWlRC23rEIkUI__JJrDr-HJi?usp=sharing).
 
@@ -38,3 +57,7 @@ Your goal is to **connect at least once with each of your assigned students each
 3. Feel free to **check in with students via Slack regularly**, especially if you haven’t heard from them in a while. This can help build relationships and let students know you are invested in their success.
 
 For resources on completing assignment reviews and 1:1 sessions, access the [Big-Picture Resources page](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Big%E2%80%90Picture-Resources).
+
+# Teaching Resources 
+
+Check out the curriculum section of this wiki for week-by-week teaching resources. 

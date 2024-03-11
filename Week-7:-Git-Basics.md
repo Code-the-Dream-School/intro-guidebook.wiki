@@ -32,3 +32,12 @@
 Students tend to have trouble with Git and GitHub – consider using a whole mentor session practicing the Git workflow with students. Expect to have to practice it again in coming weeks! 
 
 # Assignment Rubric
+
+Check to ensure the following from your students: 
+
+- [ ] The student has downloaded and install VS Code and familiarized themself with its tools. 
+- [ ] The student has successfully created a new repository in their GitHub account. The repository has a proper name and description, is set to public, and has been initialized with a README file. 
+- [ ] The student has successfuly cloned the repository to their local machine. The student should use the HTTPS option and copy the correct repository address. 
+- [ ] The student has added their full name to the README.md file and has created a new index.html file in the project directory.
+- [ ] The student has properly staged their changes, committed the staged changes with a descriptive commit message, and pushed the changes to their GitHub repository. The changes are visible in the lesson-7 branch of the repository.
+- [ ] The student has followed the instructions to create a pull request for the lesson-7 branch on GitHub. 

@@ -1,6 +1,6 @@
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 10 | HTML and Accessibility | Students will be able to write basic HTML to format content into headers, sections, images, forms, etc.; understand file structure for the purpose of referencing other files within the same repository; explain the importance of using accessibility features when building a site.| Week 10 Slides (TBD) |
+| 9 | HTML and Accessibility | Students will be able to write basic HTML to format content into headers, sections, images, forms, etc.; understand file structure for the purpose of referencing other files within the same repository; explain the importance of using accessibility features when building a site.| Week 9 Slides (TBD) |
 
 # Overview
 

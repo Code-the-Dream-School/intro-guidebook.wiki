@@ -14,10 +14,10 @@ Completed resources:
 * [Week 7: Git Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-7:-Git-Basics)
 * [Week 8: How the Web Works](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-8:-How-the-Web-Works)
 * [Week 9: HTML and Accessibility](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-9:-HTML-and-Accessibility)
+* [Week 10: CSS Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-10:-CSS-Basics)
 
 Incomplete resources:
 
-* [Week 10: CSS Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-10:-CSS-Basics)
 * [Week 11: CSS Layout](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-11:-CSS-Layout)
 * [Week 12: Responsive Design](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-12:-Responsive-Design)
 * [Week 13: The DOM API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-13:-The-DOM-API)

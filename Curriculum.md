@@ -1,4 +1,4 @@
-_This page reflects Code the Dream's Intro to Programming curriculum v.4, which was introduced in January 2024. The mentor resources update is ongoing – we appreciate your patience as we complete the resources!_
+_This page reflects Code the Dream's Intro to Programming curriculum v.4, which was introduced in January 2024._
 
 Below are links to learning objectives, curriculum resources, and rubrics for each lesson. Feel free to suggest contributions based on FAQs from students or resources you have found helpful!
 

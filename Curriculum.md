@@ -2,8 +2,6 @@ _This page reflects Code the Dream's Intro to Programming curriculum v.4, which 
 
 Below are links to learning objectives, curriculum resources, and rubrics for each lesson. Feel free to suggest contributions based on FAQs from students or resources you have found helpful!
 
-Completed resources:
-
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)
 * [Week 2: JavaScript Functions](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-2:-JavaScript-Functions)
@@ -19,9 +17,6 @@ Completed resources:
 * [Week 12: Responsive Design](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-12:-Responsive-Design)
 * [Week 13: The DOM API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-13:-The-DOM-API)
 * [Week 14: Asynchronous Programming and Promises](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-14:-Asynchronous-Programming-and-Promises)
-
-Incomplete resources:
-
 * [Week 15: Fetch API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-15:-Fetch-API)
 * [Week 16: Node, NPM, and Packages](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-16:-Node,-NPM,-and-Packages)
 * [Week 17: A Deeper Look at Git](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-17:-A-Deeper-Look-at-Git)

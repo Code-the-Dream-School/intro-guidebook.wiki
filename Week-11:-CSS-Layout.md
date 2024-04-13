@@ -1,6 +1,6 @@
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| Week | Topic | Learning Objectives | Key Resources |
+| 11 | CSS Layout | Students will be able to create a flexbox layout on one or more sections of their portfolio project by using correct syntax and proper class/id assignment in their css and html files. | Week 11 Slides (TBD) |
 
 # Overview
 

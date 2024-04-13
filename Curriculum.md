@@ -20,4 +20,4 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 * [Week 15: Fetch API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-15:-Fetch-API)
 * [Week 16: Node, NPM, and Packages](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-16:-Node,-NPM,-and-Packages)
 * [Week 17: A Deeper Look at Git](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-17:-A-Deeper-Look-at-Git)
-* [Week 18: Final Project](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-18:-Final-Project)
+* [Week 18: Final Project](https://drive.google.com/file/d/1M_E6-lJjCYhClFVpjUGLotk0BS9AZ8fM/view?usp=sharing)

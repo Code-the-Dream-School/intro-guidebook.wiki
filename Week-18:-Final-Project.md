@@ -1,7 +1,1 @@
-| Week | Topic | Learning Objectives | Key Resources |
-|-------|-------|--------------------|-------------|
-| Week | Topic | Learning Objectives | Key Resources |
-
-# Overview
-# Guidance for Mentors
-# Assignment Rubric
+See [final project rubric](https://drive.google.com/file/d/1M_E6-lJjCYhClFVpjUGLotk0BS9AZ8fM/view?usp=sharing). 

@@ -18,7 +18,7 @@ Completed resources:
 * [Week 11: CSS Layout](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-11:-CSS-Layout)
 * [Week 12: Responsive Design](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-12:-Responsive-Design)
 * [Week 13: The DOM API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-13:-The-DOM-API)
-* [Week 14: Asynchronous Programming and Promises](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-14: Asynchronous-Programming-and-Promises)
+* [Week 14: Asynchronous Programming and Promises](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-14:-Asynchronous-Programming-and-Promises)
 
 Incomplete resources:
 

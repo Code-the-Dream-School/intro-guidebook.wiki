@@ -25,7 +25,7 @@ Code the Dream class mentors can take on two roles: **Group Instructors** and **
 
 ## Group Instructors
 
-Group Instructors hold one (or more) weekly one-hour Zoom sessions with small groups of. In these sessions, Group Instructors can review the content students have learned asynchronously, answer questions and provide examples about the content, facilitate discussions on the content and assignments, and guide students through the initial steps of the assignment. 
+Group Instructors hold one (or more) weekly one-hour Zoom sessions with small groups of students. In these sessions, Group Instructors can review the content students have learned asynchronously, answer questions and provide examples about the content, facilitate discussions on the content and assignments, and guide students through the initial steps of the assignment. 
 
 **Check out the [Quick Start Guide for Group Instructors](https://github.com/Code-the-Dream-School/intro-guidebook/blob/main/Group%20Instructor%20%E2%80%93%20Intro%20to%20Programming%20(1).pdf) to get an easy overview of your responsibilities and resources.**
 
@@ -40,7 +40,7 @@ Group Instructors hold one (or more) weekly one-hour Zoom sessions with small gr
 
 ## By-Appointment Mentors & Reviewers
 
-**By-Appointment Mentors & Reviewers** are paired with 3-5 students in a cohort. They review these students' assignments each week and are available for 1:1 meetings with students who need individual help. 
+**By-Appointment Mentors & Reviewers** are paired with 3-5 students in a cohort. They review these students' assignments each week and are available for 1:1 meetings with any students in the class who need individual help. 
 
 **Check out the [Quick Start Guide for 1:1 Mentors and Reviewers](https://github.com/Code-the-Dream-School/intro-guidebook/blob/main/1_1%20Mentor%20and%20Reviewer%20-%20Intro%20to%20Programming%20(1)%20(1).pdf) to get an easy overview of your responsibilities and resources.**
 
@@ -52,7 +52,7 @@ Group Instructors hold one (or more) weekly one-hour Zoom sessions with small gr
 **What should I be doing each week as a By-Appointment Mentor and Reviewer?**
 
 Your goal is to **connect at least once with each of your assigned students each week**. This can be through an assignment review, Calendly 1:1 meeting, or a Slack conversation.
-1. **Review student assignments** using the rubric in the GitHub guidebook. See below for some tips on reviewing student assignments. Try to review an assignment within a week of its submission.
+1. **Review student assignments** using the rubric in the GitHub guidebook. See below for some tips on reviewing student assignments. Try to review an assignment within three days of its submission.
 2. **Meet 1:1 with students** who schedule a meeting. See below for a sample outline of a 1:1 session.
 3. Feel free to **check in with students via Slack regularly**, especially if you haven’t heard from them in a while. This can help build relationships and let students know you are invested in their success.
 

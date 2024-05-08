@@ -19,7 +19,7 @@ Let Reid know if you have not received access to either of these platforms.
 
 Students may be enrolled in any one of our four 18-week classes: Intro to Programming, React.js, Node.js, and Ruby on Rails. Each week, students have access to video and article learning materials and are required to complete a coding assignment. Mentors help students by reviewing assignments, hosting small group instructional sessions, and meeting 1:1 with students. 
 
-# # Overview of mentor roles and responsibilities
+# Overview of mentor roles and responsibilities
 
 Code the Dream class mentors can take on two roles: **Group Instructors** and **1:1 Mentors & Reviewers**. These responsibilities are also linked in the [Mentor Toolkit folder](https://drive.google.com/drive/folders/1SOenQ03OyWlRC23rEIkUI__JJrDr-HJi?usp=sharing).
 

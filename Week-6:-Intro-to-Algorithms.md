@@ -28,28 +28,28 @@ The assignment questions have not necessarily been covered in depth in the lesso
 
 Question 1: 
 
-function pairsMaker(array) {
-
-  // remove duplicate numbers
-  let uniqueElements = new Set(array);
-  let tempArray = [...uniqueElements];
-
-  // Now, create the pairs
-  let pairs = [];
-  for (let i = 0; i < tempArray.length; i++) {
-    for (let j = 0; j < tempArray.length; j++) {
-      pairs.push([tempArray[i], tempArray[j]]);
+    function pairsMaker(array) {
+    
+      // remove duplicate numbers
+      let uniqueElements = new Set(array);
+      let tempArray = [...uniqueElements];
+    
+      // Now, create the pairs
+      let pairs = [];
+      for (let i = 0; i < tempArray.length; i++) {
+        for (let j = 0; j < tempArray.length; j++) {
+          pairs.push([tempArray[i], tempArray[j]]);
+        }
+      }
+      return pairs;
     }
-  }
-  return pairs;
-}
-
-let numbersArray = [1, 2, 1, 1, 3, 5, 2];
-
-console.log(
-  `Q1 pairsMaker: input: [${numbersArray}], output:`,
-  pairsMaker(numbersArray),
-);
+    
+    let numbersArray = [1, 2, 1, 1, 3, 5, 2];
+    
+    console.log(
+      `Q1 pairsMaker: input: [${numbersArray}], output:`,
+      pairsMaker(numbersArray),
+    );
 
 Question 2: 
 

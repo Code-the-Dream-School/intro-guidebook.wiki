@@ -42,7 +42,7 @@ Group Instructors hold one (or more) weekly one-hour Zoom sessions with small gr
 
 **By-Appointment Mentors & Reviewers** are paired with 3-5 students in a cohort. They review these students' assignments each week and are available for 1:1 meetings with any students in the class who need individual help. 
 
-**Check out the [Quick Start Guide for 1:1 Mentors and Reviewers](https://github.com/Code-the-Dream-School/intro-guidebook/blob/main/1_1%20Mentor%20and%20Reviewer%20-%20Intro%20to%20Programming%20(1)%20(1).pdf) to get an easy overview of your responsibilities and resources.**
+**Check out the [Quick Start Guide for 1:1 Mentors and Reviewers](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Quick-Start-Guide-for-1-on-1-Mentors-and-Reviewers) to get an easy overview of your responsibilities and resources.**
 
 **How do I get set up as a 1:1 Mentor and Reviewer?**
 

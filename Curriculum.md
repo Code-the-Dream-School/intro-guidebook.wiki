@@ -1,6 +1,25 @@
-_This page reflects Code the Dream's Intro to Programming curriculum v.4, which was introduced in January 2024._
-
 Below are links to learning objectives, curriculum resources, and rubrics for each lesson. Feel free to suggest contributions based on FAQs from students or resources you have found helpful!
+
+## 15 Week Curriculum (Jupiter)
+
+* Week 0: Learning to Learn
+* Week 1: JavaScript Basics
+* Week 2: JS Loops and Arrays
+* Week 3: JS Objects
+* Week 4: JS Array Methods
+* Week 5: Git Basics
+* Week 6: A Deeper Look at Git
+* Week 7: The Web and HTML
+* Week 8: CSS Basics
+* Week 9: CSS Layout
+* Week 10: Responsive Design
+* Week 11: DOM API
+* Week 12: Asynchronous Programming and Promises
+* Week 13: Fetch API 
+* Week 14: Node NPM and Packages
+* Week 15: Final Project
+
+## 18 Week Curriculum (Haumea, Io)
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)

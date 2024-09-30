@@ -1,16 +1,14 @@
 Welcome to Code the Dream! Thank you for your commitment to creating a world in which tech comes from all of us and benefits all of us. This guide has all the resources you need to get set up as a classes volunteer with Code the Dream.
 
-**Table of Contents**
+#### Table of Contents 
 
-If you have questions, please reach out to [Reid](mailto:reid@codethedream.org), [Mary Alice](mailto:maryalice@codethedream.org), or your Cohort Instructional Leader.
-
-Also, make sure to add Code the Dream as a volunteer experience on LinkedIn! [Here is a quick reference guide](https://docs.google.com/document/d/1b_xKcBkqlsCWMci-X8oClXzD7DPJhkThjTO0tANpLzc/edit?usp=sharing) with language to describe your volunteer role. And feel free to connect with CTD on social media:
-
-  * [Facebook](https://www.facebook.com/CodeTheDream/)
-  * [LinkedIn](https://www.linkedin.com/school/code-the-dream/)
-  * [Instagram](https://www.instagram.com/code_the_dream/?hl=en)
-  * [Twitter](https://twitter.com/codethedream)
-  * [TikTok](https://www.tiktok.com/@codethedream)
+* [Getting Started](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Mentor-Onboarding#group-instructors)
+  * [Group Instructors](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Mentor-Onboarding#group-instructors)
+  * [By-Appointment Mentors & Reviewers](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Mentor-Onboarding#by-appointment-mentors--reviewers)
+* [Teaching Resources](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Mentor-Onboarding#by-appointment-mentors--reviewers)
+  * [Assignment Review](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Mentor-Onboarding#resources-for-assignment-review)
+  * [Group Instructors](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Mentor-Onboarding#resources-for-group-instructors)
+  * [By-Appointment Mentors & Reviewers](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Mentor-Onboarding#resources-for-11-mentors)
 
 # Getting Started
 There are two main platforms you'll use to volunteer:
@@ -18,10 +16,6 @@ There are two main platforms you'll use to volunteer:
   * [CTD Learns App](https://classes.codethedream.org/) (Code the Dream's LMS for students). 
 
 Let Reid know if you have not received access to either of these platforms. 
-
-# Overview of mentor roles and responsibilities
-
-Code the Dream class mentors can take on two roles: **Group Instructors** and **1:1 Mentors & Reviewers**. These responsibilities are also linked in the [Mentor Toolkit folder](https://drive.google.com/drive/folders/1SOenQ03OyWlRC23rEIkUI__JJrDr-HJi?usp=sharing).
 
 ## Group Instructors
 
@@ -56,32 +50,24 @@ Your goal is to **connect at least once with each of your assigned students each
 2. **Meet 1:1 with students** who schedule a meeting. See below for a sample outline of a 1:1 session.
 3. Feel free to **check in with students via Slack regularly**, especially if you haven’t heard from them in a while. This can help build relationships and let students know you are invested in their success.
 
-For resources on completing assignment reviews and 1:1 sessions, access the [Big-Picture Resources page](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Big%E2%80%90Picture-Resources).
-
 # Teaching Resources 
 
 Check out the [curriculum](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Curriculum) section of this wiki for week-by-week teaching resources. 
 
 Any kind of teaching is hard – it demands time, technical knowledge, and emotional labor. These resources are here to make sure you know exactly what to do walking into a mentor session, and have evidence-backed strategies for how to engage with students. 
 
-What's on this page? 
-* Resources for assignment review
-* Resources for 1:1 Mentors 
-* Resources for Group Instructors
-* Research-supported tips for effective mentor sessions
-
 You can find additional resources linked in this [Mentor Toolkit](https://drive.google.com/drive/folders/1SOenQ03OyWlRC23rEIkUI__JJrDr-HJi?usp=sharing) Google Drive folder!
 
-# Resources for Assignment Review
+## Resources for Assignment Review
 
-## Outline of the Process
+### Outline of the Process
 
 1. Student submits a form with their assignment link, questions, and additional details about their lesson/assignment
 2. Reviewer receives an automated email with details and their dashboard page is updated with the submission details as well
 3. Reviewer checks work and provides feedback
 4. Reviewer submits a form that notifies CTD and the student that the assignment has been reviewed
 
-## Instructions
+### Instructions
 
 1. When a student submits an assignment, you will receive an automated email from Airtable with details and questions about the assignment. You will also have a link in that email to a webform that you will need to complete and submit once you have finished your review. Mary Alice will provide you with an Airtable dashboard that shows you all of your outstanding and completed reviews. 
 2. Click on the link in your email or on the dashboard to be directed to the student’s pull request in their GitHub repository (or their Replit if you are in the early Intro lessons). 
@@ -91,7 +77,7 @@ You can find additional resources linked in this [Mentor Toolkit](https://drive.
 
 Intro CILs Tom and Teresa have put suggestions reviewing assignments in both Replit and GitHub [here](https://docs.google.com/document/d/1PN8irQoBGrqoGpydzVqBGfYwcR2qM7Bh/edit). It's a living document, so feel free to return to it for more tips throughout the class. 
 
-## Tips for Assignment Review
+### Tips for Assignment Review
 
 1. Base your feedback on the learning objectives found on the Curriculum page. Feel free to suggest syntax improvements or best practices, but focus on whether the student met the learning objective. 
 2. Provide feedback on strengths and areas of improvement. Instead of just listing areas to fix, tell students what you like! 
@@ -100,30 +86,13 @@ Intro CILs Tom and Teresa have put suggestions reviewing assignments in both Rep
 
 If you have a busy week and might get behind on assignment review, please tell your students and the CIL for your class! Students are very understanding, but like knowing when to expect an assignment review update. CILs can help either organize a temporary shuffle of reviews or help out in a pinch.
 
-# Resources for 1:1 Mentors 
-
-The most important thing you can do as a 1:1 mentor is make your students feel comfortable. Some students are more social than others, but no students will reach out or ask for help if they don't feel safe and relaxed in your sessions. Be proactive in building relationships with your students – reach out on Slack, check in with them, and remind them that you care about them. 
-
-* Check out CTD’s [norms for communicating with students](https://docs.google.com/document/d/e/2PACX-1vQIipbHD9o5p6p1H6DDrrKX1mbtU0D7vDZF059L-UdFOvozu2k3E1OjQ1_MCuUSLbrtuZ4ofzNcRUpk/pub), and reach out to Reid if you ever have an interaction with a student that makes you feel uncomfortable.
-* Keep a lively DM conversation going on with your regular students. Sometimes, they don't need a session, but will appreciate a check-in from you.  
-
-## Sample Mentor Session Outline
-
-1. **Check in personally** with the student. What’s going on in their life? How are they feeling about the class? 
-2. Try to **assess the student’s level of understanding** of this week’s material. 
-3. **Ask** students how much they have completed of (1) the online learning materials and (2) the assignment. 
-4. **Use the learning objectives** to determine how close the student is to understanding the week’s material. 
-5. **Address specific questions** from the student. Remember to let the student lead the thinking here, even [if they are reluctant to do so](https://docs.google.com/document/d/1Ipdz-nqDTmTIpCEtq29w9z-Z2Ybjo0frF0vN5RnrsG4/edit?usp=sharing). 
-6. **Help the student set a specific goal** about when they will work on this week’s assignment and when they expect to turn it in. 
-7. **Complete the [Mentor Session Report Form](https://airtable.com/appoSRJMlXH9KvE6w/shrp0jjRtoMyTXRzh)** and let the CILs or CTD staff know if there are any areas your or the student need additional support.
-
-# Resources for Group Instructors
+## Resources for Group Instructors
 
 The most important thing you can do as a Group Instructor is make your students feel comfortable sharing, asking questions, and discussing. In the most effective mentor sessions, you may only do 20% of the talking because students are active and leading conversations of their own. Creating an environment that feels safe, friendly, and open to questions is key in getting to this type of mentor session. 
 
 Check out CTD’s [norms for communicating with students](https://docs.google.com/document/d/e/2PACX-1vQIipbHD9o5p6p1H6DDrrKX1mbtU0D7vDZF059L-UdFOvozu2k3E1OjQ1_MCuUSLbrtuZ4ofzNcRUpk/pub), and reach out to Reid if you ever have an interaction with a student that makes you feel uncomfortable.  
 
-## Sample Mentor Session Outline
+### Sample Mentor Session Outline
 
 1. **Welcome students to the session and take attendance**. You may want to ask an icebreaker question to get students talking. Building trust and creating an environment where students feel comfortable is essential to learning. Make sure you have heard from each student before you start, even if it’s a simple “hi” in the Zoom chat. 
 2. **Assess students’ progress**. Students may be on different levels of understanding with the material. Ask, “On a scale of 1-5, rate where your progress on the assignments: (1) Haven’t started (2) Just started (3) About halfway (4) Almost done (5) Done.” You may need to pivot based on students’ responses. 
@@ -133,7 +102,7 @@ Check out CTD’s [norms for communicating with students](https://docs.google.co
 6. **Complete the [Mentor Session Report Form](https://airtable.com/appoSRJMlXH9KvE6w/shrp0jjRtoMyTXRzh)** (even if no one attends your session) and post a recap of what you discussed in your mentor session in the #[class name]-announcements channel. 
 Please avoid canceling mentor sessions – this creates instability for students. You can ask if another mentor will substitute for you that week. If you have to cancel or reschedule your mentor session, please message students in #[class name]-announcements channel and update the mentor sessions spreadsheet.
 
-## Teaching Tips for Group Mentors 
+### Teaching Tips for Group Mentors 
 
 Some research-supported strategies to use in your sessions are: 
 
@@ -143,3 +112,20 @@ Some research-supported strategies to use in your sessions are:
 4. **Anonymous Surveys**. Sometimes, students are more comfortable sharing their questions anonymously. You can create a quick Google Form that allows students to submit questions. 
 5. **“Warm call” on students**. Cold-calling students can be intimidating, so you can check in with quiet students by saying something like: “Christine, I haven’t heard from you today, so I’m going to ask you about [topic] next.” 
 6. **Repeat/Reframe**. Remember that many students are not native English speakers. It’s always helpful to repeat or reframe questions/answers if you feel like students don’t understand, or incorporate visuals. 
+
+## Resources for 1:1 Mentors 
+
+The most important thing you can do as a 1:1 mentor is make your students feel comfortable. Some students are more social than others, but no students will reach out or ask for help if they don't feel safe and relaxed in your sessions. Be proactive in building relationships with your students – reach out on Slack, check in with them, and remind them that you care about them. 
+
+* Check out CTD’s [norms for communicating with students](https://docs.google.com/document/d/e/2PACX-1vQIipbHD9o5p6p1H6DDrrKX1mbtU0D7vDZF059L-UdFOvozu2k3E1OjQ1_MCuUSLbrtuZ4ofzNcRUpk/pub), and reach out to Reid if you ever have an interaction with a student that makes you feel uncomfortable.
+* Keep a lively DM conversation going on with your regular students. Sometimes, they don't need a session, but will appreciate a check-in from you.  
+
+### Sample Mentor Session Outline
+
+1. **Check in personally** with the student. What’s going on in their life? How are they feeling about the class? 
+2. Try to **assess the student’s level of understanding** of this week’s material. 
+3. **Ask** students how much they have completed of (1) the online learning materials and (2) the assignment. 
+4. **Use the learning objectives** to determine how close the student is to understanding the week’s material. 
+5. **Address specific questions** from the student. Remember to let the student lead the thinking here, even [if they are reluctant to do so](https://docs.google.com/document/d/1Ipdz-nqDTmTIpCEtq29w9z-Z2Ybjo0frF0vN5RnrsG4/edit?usp=sharing). 
+6. **Help the student set a specific goal** about when they will work on this week’s assignment and when they expect to turn it in. 
+7. **Complete the [Mentor Session Report Form](https://airtable.com/appoSRJMlXH9KvE6w/shrp0jjRtoMyTXRzh)** and let the CILs or CTD staff know if there are any areas your or the student need additional support.

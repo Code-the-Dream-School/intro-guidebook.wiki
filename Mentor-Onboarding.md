@@ -48,7 +48,7 @@ Group Instructors hold one (or more) weekly one-hour Zoom sessions with small gr
 Your goal is to **connect at least once with each of your assigned students each week**. This can be through an assignment review, Calendly 1:1 meeting, or a Slack conversation.
 1. **Review student assignments** using the rubric in the GitHub guidebook. See below for some tips on reviewing student assignments. Try to review an assignment within three days of its submission.
 2. **Meet 1:1 with students** who schedule a meeting. See below for a sample outline of a 1:1 session.
-3. Feel free to **check in with students via Slack regularly**, especially if you haven’t heard from them in a while. This can help build relationships and let students know you are invested in their success.
+3. **Check in with students via Slack weekly**, especially if they have not scheduled a 1:1 meeting with you. 
 
 # Teaching Resources 
 

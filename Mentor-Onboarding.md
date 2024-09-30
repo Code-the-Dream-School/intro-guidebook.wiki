@@ -2,7 +2,7 @@ Welcome to Code the Dream! Thank you for your commitment to creating a world in 
 
 If you have questions, please reach out to [Reid](mailto:reid@codethedream.org), [Mary Alice](mailto:maryalice@codethedream.org), or your Cohort Instructional Leader.
 
-Also, make sure to add Code the Dream as a volunteer experience on LinkedIn! [Here is a quick reference guide](https://docs.google.com/document/d/1b_xKcBkqlsCWMci-X8oClXzD7DPJhkThjTO0tANpLzc/edit?usp=sharing) with language to describe your volunteer role. Also, connect with CTD on social media:
+Also, make sure to add Code the Dream as a volunteer experience on LinkedIn! [Here is a quick reference guide](https://docs.google.com/document/d/1b_xKcBkqlsCWMci-X8oClXzD7DPJhkThjTO0tANpLzc/edit?usp=sharing) with language to describe your volunteer role. And feel free to connect with CTD on social media:
 
   * [Facebook](https://www.facebook.com/CodeTheDream/)
   * [LinkedIn](https://www.linkedin.com/school/code-the-dream/)

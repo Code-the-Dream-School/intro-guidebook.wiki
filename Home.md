@@ -1,4 +1,4 @@
-**Welcome to the intro-guidebook wiki!** This is a hub for all the available mentor resources in Code the Dream's Intro to Programming class. If you are joining as a first-time mentor, start by checking out the Mentor Onboarding page.
+**Welcome to the intro-guidebook wiki!** This is a hub for all the available mentor resources in Code the Dream's Intro to Programming class. If you are joining as a first-time mentor, start by checking out the Mentor Resources page.
 
 As always, we extend a heartfelt thanks for volunteering with Code the Dream. We're grateful for the knowledge and experience you bring to our students, and are excited for the relationships you will build. Please [contact Reid](mailto:reid@codethedream.org) if you have any questions about these materials. 
 

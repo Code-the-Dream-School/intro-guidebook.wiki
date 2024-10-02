@@ -9,7 +9,7 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 * Week 4: JS Array Methods
 * Week 5: Git Basics
 * Week 6: A Deeper Look at Git
-* Week 7: The Web and HTML
+* [Week 7: The Web and HTML](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-07-The-Web-and-HTML)
 * Week 8: CSS Basics
 * Week 9: CSS Layout
 * Week 10: Responsive Design

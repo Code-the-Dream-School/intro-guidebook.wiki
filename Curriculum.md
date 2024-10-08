@@ -10,14 +10,14 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 * [Week 5: Git Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-05:-Git-Basics)
 * [Week 6: A Deeper Look at Git](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-06:-A-Deeper-Look-at-Git)
 * [Week 7: The Web and HTML](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-07-The-Web-and-HTML)
-* Week 8: CSS Basics
-* Week 9: CSS Layout
-* Week 10: Responsive Design
-* Week 11: DOM API
-* Week 12: Asynchronous Programming and Promises
-* Week 13: Fetch API 
-* Week 14: Node NPM and Packages
-* Week 15: Final Project
+* [Week 8: CSS Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-08:-CSS-Basics)
+* [Week 9: CSS Layout](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-09:-CSS-Layout)
+* [Week 10: Responsive Design](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-10:-Responsive-Design)
+* [Week 11: DOM API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-11:-DOM-API)
+* [Week 12: Asynchronous Programming and Promises](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-12:-Asynchronous-Programming-and-Promises)
+* [Week 13: Fetch API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-13:-Fetch-API)
+* [Week 14: Node NPM and Packages](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-14:-Asynchronous-Programming-and-Promises)
+* [Week 15: Final Project](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-15:-Final-Project)
 
 ## 18 Week Curriculum (Haumea, Io)
 

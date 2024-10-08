@@ -1,7 +1,7 @@
 | Week | Topic | Learning Objectives |
 |-------|-------|--------------------|
-| 5 | How the Web Works | Students will be able to explain what a browser, URL, domain, and IP address are; describe the difference between HTTP and HTTPS. |
-| 5 | HTML and Accessibility | Students will be able to write basic HTML to format content into headers, sections, images, forms, etc.; understand file structure for the purpose of referencing other files within the same repository; explain the importance of using accessibility features when building a site.|
+| 7 | How the Web Works | Students will be able to explain what a browser, URL, domain, and IP address are; describe the difference between HTTP and HTTPS. |
+| 7 | HTML and Accessibility | Students will be able to write basic HTML to format content into headers, sections, images, forms, etc.; understand file structure for the purpose of referencing other files within the same repository; explain the importance of using accessibility features when building a site.|
 
 # Overview
 

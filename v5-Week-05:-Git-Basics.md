@@ -2,7 +2,7 @@
 
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 5 | Git Basics | Students will be able to explain what a repository is and how commits record the change history of document(s); create a new GitHub repository, clone it locally, and push to it to create a pull request successfully. | Week 7 Slides |
+| 5 | Git Basics | Students will be able to explain what a repository is and how commits record the change history of document(s); create a new GitHub repository, clone it locally, and push to it to create a pull request successfully. | Week 5 Slides TBD |
 
 # Overview
   * Text editors

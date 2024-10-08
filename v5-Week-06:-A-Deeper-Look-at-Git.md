@@ -1,6 +1,6 @@
 | Week | Topic | Learning Objectives | Key Resources |
 |-------|-------|--------------------|-------------|
-| 17 | A Deeper Look at Git | Students will be abel to develop a better understanding of git version control and command usage in the command line. | Week 17 Slides TBD |
+| 6 | A Deeper Look at Git | Students will be abel to develop a better understanding of git version control and command usage in the command line. | Week 6 Slides TBD |
 
 # Overview
 

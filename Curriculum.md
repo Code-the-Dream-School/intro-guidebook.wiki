@@ -1,6 +1,8 @@
 Below are links to learning objectives, curriculum resources, and rubrics for each lesson. Feel free to suggest contributions based on FAQs from students or resources you have found helpful!
 
-## 15 Week Curriculum (Jupiter)
+## 15-Week Curriculum (Jupiter)
+
+_Introduced in fall 2024_
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics and Functions](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-01-JavaScript-Basics-and-Functions)
@@ -19,7 +21,9 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 * [Week 14: Node NPM and Packages](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-14:-Asynchronous-Programming-and-Promises)
 * [Week 15: Final Project](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-15:-Final-Project)
 
-## 18 Week Curriculum (Haumea, Io)
+## 18-Week Curriculum (Haumea, Io)
+
+_Introduced in spring 2024_
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)

@@ -2,7 +2,7 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 
 ## 15 Week Curriculum (Jupiter)
 
-* Week 0: Learning to Learn
+* [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics and Functions](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-01-JavaScript-Basics-and-Functions)
 * Week 2: JS Loops and Arrays
 * Week 3: JS Objects

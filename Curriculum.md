@@ -4,11 +4,11 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics and Functions](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-01-JavaScript-Basics-and-Functions)
-* Week 2: JS Loops and Arrays
-* Week 3: JS Objects
-* Week 4: JS Array Methods
-* Week 5: Git Basics
-* Week 6: A Deeper Look at Git
+* [Week 2: JS Loops and Arrays](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-02:-JS-Loops-and-Arrays)
+* [Week 3: JS Objects](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-03:-JS-Objects)
+* [Week 4: JS Array Methods](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-04:-JS-Array-Methods)
+* [Week 5: Git Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-05:-Git-Basics)
+* [Week 6: A Deeper Look at Git](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-06:-A-Deeper-Look-at-Git)
 * [Week 7: The Web and HTML](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-07-The-Web-and-HTML)
 * Week 8: CSS Basics
 * Week 9: CSS Layout

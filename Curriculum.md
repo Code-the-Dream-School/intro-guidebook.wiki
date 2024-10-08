@@ -2,7 +2,7 @@ Below are links to learning objectives, curriculum resources, and rubrics for ea
 
 ## 15-Week Curriculum (Jupiter)
 
-_Introduced in fall 2024_
+_Introduced in the Fall 2024 trimester._
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics and Functions](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-01-JavaScript-Basics-and-Functions)
@@ -23,7 +23,7 @@ _Introduced in fall 2024_
 
 ## 18-Week Curriculum (Haumea, Io)
 
-_Introduced in spring 2024_
+_Introduced in the Spring 2024 trimester._
 
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-0:-Learning-to-Learn)
 * [Week 1: JavaScript Basics](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-1:-JavaScript-Basics)

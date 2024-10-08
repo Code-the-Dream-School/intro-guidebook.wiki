@@ -19,7 +19,7 @@ _Introduced in the Fall 2024 trimester._
 * [Week 12: Asynchronous Programming and Promises](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-12:-Asynchronous-Programming-and-Promises)
 * [Week 13: Fetch API](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-13:-Fetch-API)
 * [Week 14: Node NPM and Packages](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/Week-14:-Asynchronous-Programming-and-Promises)
-* [Week 15: Final Project](https://github.com/Code-the-Dream-School/intro-guidebook/wiki/v5-Week-15:-Final-Project)
+* [Week 15: Final Project](https://drive.google.com/file/d/1M_E6-lJjCYhClFVpjUGLotk0BS9AZ8fM/view
 
 ## 18-Week Curriculum (Haumea, Io)
 

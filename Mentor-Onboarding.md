@@ -56,7 +56,7 @@ Check out the [curriculum](https://github.com/Code-the-Dream-School/intro-guideb
 
 Any kind of teaching is hard – it demands time, technical knowledge, and emotional labor. These resources are here to make sure you know exactly what to do walking into a mentor session, and have evidence-backed strategies for how to engage with students. 
 
-You can find additional resources linked in this [Mentor Toolkit](https://drive.google.com/drive/folders/1SOenQ03OyWlRC23rEIkUI__JJrDr-HJi?usp=sharing) Google Drive folder!
+You can find additional resources linked in this [Mentor Toolkit](https://drive.google.com/drive/folders/1b1nlNKP0E8ydPrNmnIcyGhaHFEQgsZlJ?usp=drive_link) Google Drive folder!
 
 ## Resources for Assignment Review
 

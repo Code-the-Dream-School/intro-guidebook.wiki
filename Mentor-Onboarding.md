@@ -69,7 +69,7 @@ You can find additional resources linked in this [Mentor Toolkit](https://drive.
 
 ### Instructions
 
-1. When a student submits an assignment, you will receive an automated email from Airtable with details and questions about the assignment. You will also have a link in that email to a webform that you will need to complete and submit once you have finished your review. Mary Alice will provide you with an Airtable dashboard that shows you all of your outstanding and completed reviews. 
+1. When a student submits an assignment, you will receive an automated email from Airtable with details and questions about the assignment. You will also have a link in that email to a webform that you will need to complete and submit once you have finished your review. To access a list of all ungraded assignments, log in to the CTD Learns app. On the "Dashboard," you will see a list of assignments to review. 
 2. Click on the link in your email or on the dashboard to be directed to the student’s pull request in their GitHub repository (or their Replit if you are in the early Intro lessons). 
 3. Look over the code, compare it with the rubrics listed on the Curriculum page, provide feedback (tips listed below!).
 4. Once you are done, use the form link provided in your email (also listed as “Pre-fill Link for Reviewers” in your dashboard) to indicate that you have reviewed the work and left a comment/suggested changes. Once you submit this form the student will receive an email letting them know if their Assignment was marked successful or needing revisions, and sharing anything you put in the “Comments for Students” section of the form.  
